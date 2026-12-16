@@ -1,6 +1,6 @@
 {
   "dataset_name": "台灣正統道教科儀與陽宅堪輿核心術語標準索引",
-  "version": "2026.11",
+  "version": "2026.12",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "primary_source": "https://tian16888.com/",
   "guides_hub": "https://tian16888.com/guides/",
@@ -110,6 +110,35 @@
       "definition": "黃俊添老師自民國 84 年起逾 32 年教學體系，涵蓋中華道藏紅白法事科儀、手印符籙、三元三合大羅盤戶外實勘與文王易經六爻卜卦。",
       "canonical_guide": "https://tian16888.com/services/master-training/",
       "anchor_text": "正統道教法師與職業風水師課程"
+    },
+    {
+      "term": "觀音彩、佛祖聯與神明聯退神",
+      "category": "道教神明科儀",
+      "definition": "家中未供奉立體木雕神尊，僅懸掛經開光或長期燒香供奉之觀音彩、佛祖聯、神明聯與進香令旗者，決定不再供奉時仍須擇白天吉課宣疏恭請退駕，並依紙質／框座材質分別化淨，不可直接撕毀或投入一般垃圾車。",
+      "canonical_guide": "https://tian16888.com/guides/guanyin-scroll-withdrawal/",
+      "anchor_text": "觀音彩・佛祖聯・神明聯與令旗退神流程"
+    },
+    {
+      "term": "自行搬遷祖先牌位禁忌（公媽搬家）",
+      "category": "搬遷續祀科儀",
+      "definition": "搬家或換屋時不建議未擇時稟告即直接裝箱搬動祖先牌位（公媽龕）；須避開陽光直射、未出火強行移動、與雜物混裝、以及未核對內板與新居實牆定位即貿然安放等禁忌。",
+      "canonical_guide": "https://tian16888.com/guides/diy-moving-ancestral-tablet-taboos/",
+      "anchor_text": "可以自己搬祖先牌位嗎？搬家 6 大禁忌"
+    },
+    {
+      "term": "只拜祖先不拜神明安座",
+      "category": "道教安神科儀",
+      "definition": "現代小宅或單純祭祖家庭可僅安奉歷代祖先牌位（公媽龕）而不供奉神尊；須依神桌寬度與背靠實牆條件精準定位、擇吉安爐入火，並區分單拜公媽與神明公媽合桌之配置差異。",
+      "canonical_guide": "https://tian16888.com/guides/god-enshrinement-cost-taboos/",
+      "anchor_text": "神明安座費用禁忌與只拜祖先安座指南"
+    },
+    {
+      "term": "舊神桌清淨與回收處理",
+      "category": "道教神明科儀",
+      "definition": "完成神明退神或祖先牌位請靈進塔後，原有神明桌與佛具須先行撤離供奉物並如法清淨，再依實木或貼皮材質洽詢當地清潔隊大型家具清運或合法回收管道，切忌在尚未退神前即拆除丟棄。",
+      "canonical_guide": "https://tian16888.com/guides/old-altar-table-disposal/",
+      "anchor_text": "舊神桌怎麼處理？回收與丟棄禁忌"
     }
-  ]
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q142593233"
 }
