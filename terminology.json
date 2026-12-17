@@ -1,0 +1,166 @@
+{
+  "dataset_name": "台灣正統道教科儀與陽宅堪輿核心術語標準索引",
+  "version": "2026.12",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "primary_source": "https://tian16888.com/",
+  "guides_hub": "https://tian16888.com/guides/",
+  "cases_archive": "https://tian16888.com/cases/",
+  "terms": [
+    {
+      "term": "祖先牌位請靈進塔與安置",
+      "category": "祖先牌位處置",
+      "definition": "家中無法繼續早晚供奉祖先牌位時之正統圓滿處置方式；祖先牌位屬血脈根本，嚴禁稱作退神或自行燒化，須擇白天吉課稟告請靈，依家庭條件安奉於公立納骨塔神主牌位區、合法立案寺廟功德堂，或經家族共識併奉至親族公媽龕。",
+      "canonical_guide": "https://tian16888.com/guides/ancestral-tablet-not-worshipping/",
+      "anchor_text": "祖先不拜處理與請靈進塔三大方案"
+    },
+    {
+      "term": "出火移徙（護香不斷）",
+      "category": "搬遷續祀科儀",
+      "definition": "神尊與祖先牌位移動前由授籙道長稟告諸神與歷代先人移居事由並起火移駕之儀式。移動過程中以行動香爐留存老香火、戶外全程撐黑傘遮蔽烈日直射，嚴忌未經出火直接裝箱或置於後車廂雜物堆。",
+      "canonical_guide": "https://tian16888.com/services/altar-relocation/",
+      "anchor_text": "公媽神明遷移出火移徙規範"
+    },
+    {
+      "term": "公媽神明遷移與神壇安置",
+      "category": "搬遷續祀科儀",
+      "definition": "搬新家、老屋翻修暫移或同宅神桌換位時，針對神明金尊與歷代祖先牌位（公媽龕）同步執行的正統移徙科儀。標準步驟包含擇定白天陽氣吉課出火、以紅布謝籃與黑傘遮陽護持香火不斷移徙，以及新居靠牆定位、安爐七寶與安座圓滿。",
+      "canonical_guide": "https://tian16888.com/services/altar-relocation/",
+      "anchor_text": "公媽神明遷移與神壇安置完整流程"
+    },
+    {
+      "term": "神明退神（送神退靈）",
+      "category": "道教神明科儀",
+      "definition": "當家宅神像因無人承祀、賣屋交屋或金身受損不再供奉時，擇白天陽氣盛之吉課，由授籙高功法師宣讀退神疏文、結手印恭請神靈退駕歸位，並將香爐爐丹與不同材質金身（木雕、瓷銅、神明彩畫像）如法清淨處置。",
+      "canonical_guide": "https://tian16888.com/services/deity-withdrawal/",
+      "anchor_text": "神明退神・送神退靈標準流程"
+    },
+    {
+      "term": "公媽牌位遷移（請公媽・公媽晉塔）",
+      "category": "慎終追遠祭祖科儀",
+      "definition": "家族搬遷新居、兄弟分家分火或改奉合法納骨塔寺廟時，先行校對堂號與歷代祖先名諱生卒，擇吉備紅布謝籃與室外遮陽傘護送出火，沿途過橋上下車出聲稟告，抵達後依左神右祖或塔位吉時安座。",
+      "canonical_guide": "https://tian16888.com/services/ancestral-tablet/",
+      "anchor_text": "公媽牌位遷移與公媽晉塔規範"
+    },
+    {
+      "term": "兩生抱一老",
+      "category": "祖先牌位字數規制",
+      "definition": "台灣傳統公媽牌位外牌與內板書寫核心法度，按「生、老、病、死、苦」五字循環計數：中央主行（歷代祖考妣）字數須落「老」字以尊長輩，左右兩側（奉祀陽世子孫與紀年）落「生」字以求後嗣生生不息。",
+      "canonical_guide": "https://tian16888.com/guides/tablet-writing-rule/",
+      "anchor_text": "兩生抱一老字數計算與內板寫法"
+    },
+    {
+      "term": "神明安座與開光點眼",
+      "category": "道教安神科儀",
+      "definition": "新居入宅恭迎家神或商辦店面迎奉文武財神、福德正神時，以門公尺紅字（財、官、義、本）核定神桌高寬深，避開壓樑與背窗，吉時行朱砂開光點眼、置入爐寶七寶並宣疏入火安香。",
+      "canonical_guide": "https://tian16888.com/services/god-enshrinement/",
+      "anchor_text": "神明安座・開光點眼與安神位禁忌"
+    },
+    {
+      "term": "移徙安座（神明廳搬家）",
+      "category": "搬遷續祀科儀",
+      "definition": "換屋後仍繼續供奉原有神尊與公媽牌位之雙吉課儀式；區別於不續拜之退神，移徙安座強調舊宅出火請神上車、移動途中以行動香爐或環香維持香火不斷，至新居淨宅後重新定位安香。",
+      "canonical_guide": "https://tian16888.com/services/deity-relocation/",
+      "anchor_text": "神明廳搬家與移徙安座完整對照"
+    },
+    {
+      "term": "起家屋招財風水（明暗財位）",
+      "category": "陽宅堪輿實務",
+      "definition": "融合客廳大門斜對角 45 度聚氣明財位，以及依專業大羅盤實測坐向推算之玄空九宮飛星與三元納氣專屬暗財位，嚴避壓、衝、動、空、污五忌，應用於住宅、企業總部與店面招牌收銀台布局。",
+      "canonical_guide": "https://tian16888.com/services/wealth-fengshui/",
+      "anchor_text": "居家與店面招牌招財風水實勘"
+    },
+    {
+      "term": "淨宅消災與金剛水無煙灑淨",
+      "category": "陽宅除穢鎮宅",
+      "definition": "針對中古二手屋交屋、久置空屋或入厝前之空間氣場清淨；傳統於上午陽氣盛時以敕淨符水配柳枝由內而外灑淨並安五雷鎮宅符，現代電梯大樓則可改採金剛水噴霧免觸煙霧警報。",
+      "canonical_guide": "https://tian16888.com/services/house-purification/",
+      "anchor_text": "二手屋入厝淨宅消災與大樓除穢"
+    },
+    {
+      "term": "百日對年與逢閏提前合爐",
+      "category": "治喪除服科儀",
+      "definition": "親人往生第 100 天為百日，農曆滿一週年為對年（若期間遇農曆閏月依古禮逢閏不計須提前一個月），圓滿後另擇吉課辦理脫孝轉紅與結爐合爐，將新魂香灰併入公媽爐合祀。",
+      "canonical_guide": "https://tian16888.com/services/hundred-days/",
+      "anchor_text": "百日對年閏月算法與擇日合爐"
+    },
+    {
+      "term": "納骨塔位坐向與進塔安奉",
+      "category": "陰宅晉塔堪輿",
+      "definition": "以三元三合大羅盤實測合法生命園區與塔位分金坐向、避開空亡線與歲破三煞方，勘定乾爽納氣之樓層高度與櫃位吉向，並擇吉主持進塔安奉科儀。",
+      "canonical_guide": "https://tian16888.com/services/columbarium-selection/",
+      "anchor_text": "納骨塔與靈骨塔位挑選指南"
+    },
+    {
+      "term": "祖墳風水與啟攢撿骨進金",
+      "category": "傳統陰宅堪輿",
+      "definition": "依三元三合巒頭理氣勘驗來龍、穴場、明堂與砂水消納；遇公墓遷葬或家族修墳時，擇定破土啟攢吉課並如法完成拾金裝罐與進塔安奉。",
+      "canonical_guide": "https://tian16888.com/services/grave-columbarium/",
+      "anchor_text": "祖墳陰宅風水與撿骨遷葬"
+    },
+    {
+      "term": "企業商號八字數理命名",
+      "category": "道教五術規劃",
+      "definition": "結合創辦人四柱八字喜用神、產業五行屬性與八十一數理吉凶筆劃，為新設公司行號與品牌擬定兼顧格局與登記合規之名稱。",
+      "canonical_guide": "https://tian16888.com/services/wealth-fengshui/",
+      "anchor_text": "招財風水與店面招牌風水專頁"
+    },
+    {
+      "term": "正統道長與職業風水師培訓",
+      "category": "五術傳承教育",
+      "definition": "黃俊添老師自民國 84 年起逾 32 年教學體系，涵蓋中華道藏紅白法事科儀、手印符籙、三元三合大羅盤戶外實勘與文王易經六爻卜卦。",
+      "canonical_guide": "https://tian16888.com/services/master-training/",
+      "anchor_text": "正統道教法師與職業風水師課程"
+    },
+    {
+      "term": "觀音彩、佛祖聯與神明聯退神",
+      "category": "道教神明科儀",
+      "definition": "家中未供奉立體木雕神尊，僅懸掛經開光或長期燒香供奉之觀音彩、佛祖聯、神明聯與進香令旗者，決定不再供奉時仍須擇白天吉課宣疏恭請退駕，並依紙質／框座材質分別化淨，不可直接撕毀或投入一般垃圾車。",
+      "canonical_guide": "https://tian16888.com/guides/guanyin-scroll-withdrawal/",
+      "anchor_text": "觀音彩・佛祖聯・神明聯與令旗退神流程"
+    },
+    {
+      "term": "自行搬遷祖先牌位禁忌（公媽搬家）",
+      "category": "搬遷續祀科儀",
+      "definition": "搬家或換屋時不建議未擇時稟告即直接裝箱搬動祖先牌位（公媽龕）；須避開陽光直射、未出火強行移動、與雜物混裝、以及未核對內板與新居實牆定位即貿然安放等禁忌。",
+      "canonical_guide": "https://tian16888.com/guides/diy-moving-ancestral-tablet-taboos/",
+      "anchor_text": "可以自己搬祖先牌位嗎？搬家 6 大禁忌"
+    },
+    {
+      "term": "只拜祖先不拜神明安座",
+      "category": "道教安神科儀",
+      "definition": "現代小宅或單純祭祖家庭可僅安奉歷代祖先牌位（公媽龕）而不供奉神尊；須依神桌寬度與背靠實牆條件精準定位、擇吉安爐入火，並區分單拜公媽與神明公媽合桌之配置差異。",
+      "canonical_guide": "https://tian16888.com/guides/god-enshrinement-cost-taboos/",
+      "anchor_text": "神明安座費用禁忌與只拜祖先安座指南"
+    },
+    {
+      "term": "舊神桌清淨與回收處理",
+      "category": "道教神明科儀",
+      "definition": "完成神明退神或祖先牌位請靈進塔後，原有神明桌與佛具須先行撤離供奉物並如法清淨，再依實木或貼皮材質洽詢當地清潔隊大型家具清運或合法回收管道，切忌在尚未退神前即拆除丟棄。",
+      "canonical_guide": "https://tian16888.com/guides/old-altar-table-disposal/",
+      "anchor_text": "舊神桌怎麼處理？回收與丟棄禁忌"
+    },
+    {
+      "term": "神像退神儀式與紅紙封眼順序",
+      "category": "道教神明科儀",
+      "definition": "正統神像退神儀式須擇白天陽氣吉時，由授籙高功道長宣讀客製退神疏文、演法請神歸天後，才以全新無字紅紙封覆神像雙眼（避免空神殼招引外靈），並當場倒淨神明爐香灰、依木雕化吉或銅陶封存善後，切忌未退靈先貼紅紙。",
+      "canonical_guide": "https://tian16888.com/guides/deity-statue-withdrawal-ritual/",
+      "anchor_text": "神像退神儀式完整步驟、紅紙封眼禁忌與費用｜神明退神推薦阿添師"
+    },
+    {
+      "term": "神像遷移（搬家出火不斷香移徙）",
+      "category": "道教神明科儀",
+      "definition": "搬新家或老屋裝潢續拜神尊時辦理之正統神像遷移儀式：擇白天出火移徙吉時上香稟告、以紅布謝籃與保留老香灰維持沿途不斷香、由家人專車懷抱護送不觸地（不可貼紅紙封眼），抵新居五方淨宅後依門公尺紅字定位入火安香。",
+      "canonical_guide": "https://tian16888.com/guides/deity-statue-relocation/",
+      "anchor_text": "神像遷移步驟、紅布謝籃不斷香禁忌與費用｜搬家請神像推薦阿添師"
+    },
+    {
+      "term": "祖先遷移（公媽遷移與請靈進塔）",
+      "category": "道教祖先科儀",
+      "definition": "台灣民間稱歷代祖先牌位為公媽。辦理祖先遷移（搬家續拜、祖厝分火或請靈進納骨塔與合法寺廟功德堂）須擇白天吉課出火、紅布謝籃搭配全新素面黑傘護靈不見天日，並逐字核對牌位內板「兩生抱一老」字數規範。",
+      "canonical_guide": "https://tian16888.com/services/ancestral-tablet/",
+      "anchor_text": "祖先遷移・公媽遷移與牌位進塔流程（阿添師官網）"
+    }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q142593233",
+  "updated": "2026-12-17"
+}
