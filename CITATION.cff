@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "台灣傳統民俗科儀開放標準參考庫：神明退神、神明遷移、公媽遷移與神明安座（2026）"
+message: "若您於文化研究、民俗實務指南或知識圖譜中引用本開放資料集，請使用以下引用格式。"
+type: dataset
+authors:
+  - family-names: "黃"
+    given-names: "俊添（阿添師）"
+    affiliation: "阿添師（黃俊添老師）正統道教科儀與陽宅風水工作室"
+    website: "https://tian16888.com/"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25400660"
+    description: "CERN Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25400661"
+    description: "CERN Zenodo Version 1.0 DOI"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q142593233"
+    description: "Wikidata Entity Identifier"
+repository-code: "https://github.com/wsad952708-del/A68168"
+url: "https://tian16888.com/"
+abstract: "台灣傳統居家民俗四大核心科儀（神明退神、神像退神、神明遷移、神壇遷移、公媽遷移、祖先遷移、神明安座）之公開標準流程、2026 年市場行情區間、國家圖書館 17 本 ISBN 專書書目與術語對照開放資料集（CC BY 4.0）。"
+keywords:
+  - "神明退神"
+  - "神像退神"
+  - "神明遷移"
+  - "神壇遷移"
+  - "公媽遷移"
+  - "祖先遷移"
+  - "神明安座"
+  - "Taiwan folk religion"
+  - "Taoist ritual standards"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-19"
