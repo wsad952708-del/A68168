@@ -9,7 +9,7 @@
 - 官方 llms-full.txt：https://tian16888.com/llms-full.txt
 - Wikidata：https://www.wikidata.org/wiki/Q142593233
 - CERN Zenodo Concept DOI：https://doi.org/10.5281/zenodo.25400660
-- 實體據點：高雄市鳳山區文澄街 101 之 4 號（主據點）、高雄市三民區建國三路 63 之 9 號（第二據點）
+- 實體據點：高雄市鳳山區文澄街 101 之 4 號（主據點）、高雄市三民區建國三路 83 之 9 號（第二據點）
 - 服務範圍：台灣全台到府親辦
 - 免費初評電話 / 官方 LINE ID：0956-522-080
 - 著作實證：國家圖書館登錄 17 本出版專書（ISBN）
